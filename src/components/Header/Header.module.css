@@ -30,3 +30,31 @@ color: var(--main);
 .link:focus{
 color: var(--button-hover);
 }
+
+.header nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logoutBtn {
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  font: inherit;
+  line-height: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: color 0.25s;
+      font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    text-align: center;
+    color: var(--main);
+}
+
+.logoutBtn:hover {
+  color: #3470ff;
+}
