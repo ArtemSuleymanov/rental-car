@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import s from "./Home.module.css";
+import Clock from "../../components/Clock/Clock";
 
 const Home = () => {
   const navigate = useNavigate();
@@ -27,6 +28,7 @@ const Home = () => {
         <button type="button" className={s.btn} onClick={handleClick}>
           <p className={s.hero_btn_txt}>View Catalog</p>
         </button>
+        <Clock />
       </div>
     </section>
   );

@@ -1,0 +1,19 @@
+.clock {
+    margin-top: 24px;
+    text-align: center;
+    color: #fff;
+    font-family: inherit;
+}
+
+.time {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.date {
+    margin-top: 4px;
+    font-size: 16px;
+    text-transform: capitalize;
+    opacity: 0.9;
+}
