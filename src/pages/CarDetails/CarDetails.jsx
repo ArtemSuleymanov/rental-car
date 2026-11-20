@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-import axios from "axios";
+import axiosInstance from "../../api/axios";
 import s from "./CarDetails.module.css";
 import BookingForm from "../../features/BookingForm/BookingForm";
 import sprite from "../../assets/sprite.svg";
@@ -23,9 +23,7 @@ const CarDetails = () => {
   useEffect(() => {
     const fetchCar = async () => {
       try {
-        const response = await axios.get(
-          `https://car-rental-api.goit.global/cars/${id}`
-        );
+        const response = await axiosInstance.get(`/cars/${id}`);
         setCar(response.data);
       } catch {
         setError("Car not found");
@@ -64,7 +62,7 @@ const CarDetails = () => {
     <div className={s.carDetails}>
       <div className={s.imageSection}>
         <img src={img} alt={`${brand} ${model}`} className={s.carImage} />
-        <BookingForm />
+        <BookingForm carId={id} />
       </div>
 
       <div className={s.detailsSection}>
