@@ -1,0 +1,88 @@
+.footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    color: #6b7280;
+    margin-top: auto;
+}
+
+.container {
+    padding: 48px 24px 24px;
+    margin: 0 auto;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding-right: 48px;
+}
+
+.logo {
+    font-size: 20px;
+    color: #111827;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 280px;
+    margin: 0;
+}
+
+.title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0 0 12px;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.list a {
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.list a:hover {
+    color: #2563eb;
+}
+
+.bottom {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid #f3f4f6;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.legal {
+    display: flex;
+    gap: 20px;
+}
+
+.legal a {
+    color: #9ca3af;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.legal a:hover {
+    color: #4b5563;
+}

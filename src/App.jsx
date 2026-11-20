@@ -7,11 +7,15 @@ import AuthPage from './pages/Auth/AuthPage';
 import Profile from './pages/Profile/Profile';
 import Admin from './pages/Admin/Admin';
 import { PrivateRoute, AdminRoute } from './components/RouteGuards';
+import Footer from './components/Footer/Footer';
+import './App.css';
 
 function App() {
   return (
     <>
+    <div className="appWrapper">
       <Header />
+      <main className="mainContent">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/catalog" element={<Catalog />} />
@@ -39,6 +43,9 @@ function App() {
 
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      </main>
+      <Footer />
+      </div>
     </>
   );
 }
