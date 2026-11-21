@@ -1,14 +1,16 @@
 .list {
   display: grid;
-  margin-top: 56px;
   grid-template-columns: repeat(4, 276px);
-  row-gap: 48px;
-  gap: 32px;
+  gap: 48px 32px;
+  align-items: stretch;
   justify-content: center;
   list-style: none;
-  padding: 0;
-  margin: 0 auto;
-  padding-bottom: 32px;
+  margin: 56px auto 0;
+  padding: 0 0 32px;
+}
+
+.list > li {
+  display: flex;
 }
 
 .loadMoreWrapper {

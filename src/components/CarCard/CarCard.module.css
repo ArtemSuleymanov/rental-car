@@ -42,8 +42,10 @@
 
 .imgWrapper {
   position: relative;
-  border-radius: 14px;
+  width: 100%;
+  height: 268px;         
   overflow: hidden;
+  border-radius: 14px;
 }
 
 .content {
@@ -92,4 +94,18 @@
 
 .button:hover {
   background-color: #0b44cd;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  font-family: inherit;  
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      
 }
