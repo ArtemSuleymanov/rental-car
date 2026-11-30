@@ -8,6 +8,7 @@ import Profile from './pages/Profile/Profile';
 import Admin from './pages/Admin/Admin';
 import { PrivateRoute, AdminRoute } from './components/RouteGuards';
 import Footer from './components/Footer/Footer';
+import AboutPage from './pages/AboutUs/AboutUs';
 import './App.css';
 
 function App() {
@@ -40,6 +41,8 @@ function App() {
             </AdminRoute>
           }
         />
+
+        <Route path="/about" element={<AboutPage />} />
 
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

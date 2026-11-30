@@ -19,20 +19,20 @@ const Profile = () => {
             <h2 className={s.title}>Welcome, {user.name}</h2>
             <p>Email: {user.email}</p>
 
-            <h3 style={{ marginTop: 32 }}>My bookings</h3>
+            <h3 style={{ marginTop: 32 }} className={s.titleBooking}>My bookings</h3>
             {bookings.length === 0 ? (
                 <p>No bookings yet.</p>
             ) : (
-                <ul style={{ listStyle: "none", padding: 0, display: "grid", gap: 12 }}>
+                <ul className={s.listTitle}>
                     {bookings.map(b => (
                         <li
                             key={b.id}
                             style={{
-                                display: "flex", gap: 16, alignItems: "center",
+                                alignItems: "center",
                                 padding: 12, border: "1px solid #e8e8e8", borderRadius: 12
                             }}
                         >
-                            <img src={b.img} alt="" width="96" height="64"
+                            <img src={b.img} alt="" width="400" height="64"
                                 style={{ objectFit: "cover", borderRadius: 8 }} />
                             <div>
                                 <strong>{b.brand} {b.model}, {b.year}</strong>

@@ -1,0 +1,6 @@
+.listTitle {
+    listStyle: "none";
+    padding: 0;
+    display: "grid";
+    gap: 12;
+};

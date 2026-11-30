@@ -45,6 +45,9 @@ const Header = () => {
         <NavLink to="/catalog" className={s.link} onClick={closeMenu}>
           Catalog
         </NavLink>
+        <NavLink to="/about" className={s.link} onClick={closeMenu}>
+              About Us
+            </NavLink>
 
         {user ? (
           <>
