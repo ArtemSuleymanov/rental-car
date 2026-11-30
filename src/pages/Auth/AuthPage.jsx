@@ -69,9 +69,9 @@ const AuthPage = ({ mode }) => {
 
       <p className={s.hint}>
         {isRegister ? (
-          <>Already have an account? <Link to="/login">Login</Link></>
+          <>Already have an account? <Link to="/login" className={s.link}>Login</Link></>
         ) : (
-          <>No account? <Link to="/register">Register</Link></>
+          <>No account? <Link to="/register" className={s.link}>Register</Link></>
         )}
       </p>
     </div>
